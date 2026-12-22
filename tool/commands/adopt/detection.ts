@@ -154,7 +154,22 @@ export function matchImage(image: string, tables: DetectionTables): string | nul
     const entry = tables.imagePrefixToOverlay.find(
         (candidate) => prefix === candidate.prefix || prefix.startsWith(candidate.prefix)
     );
-    return entry?.overlayId ?? null;
+    if (entry) return entry.overlayId;
+
+    // Jupyter Docker Stacks moved from Docker Hub to Quay. Keep recognizing
+    // legacy minimal-notebook services without changing the generation default.
+    const legacyJupyterPrefix = 'jupyter/minimal-notebook';
+    if (prefix === legacyJupyterPrefix || prefix.startsWith(`${legacyJupyterPrefix}@`)) {
+        return (
+            tables.imagePrefixToOverlay.find(
+                (candidate) =>
+                    candidate.prefix === 'quay.io/jupyter/minimal-notebook' &&
+                    candidate.overlayId === 'jupyter'
+            )?.overlayId ?? null
+        );
+    }
+
+    return null;
 }
 
 export function matchExtension(extensionId: string, tables: DetectionTables): string | null {

@@ -641,6 +641,15 @@ Git LFS, GitHub CLI, GPG/SSH support for secure Git operations
 | **Category** | dev                                    |
 | **Tags**     | `dev`, `git`, `security`, `ssh`, `gpg` |
 
+### Gitea CLI (tea) (`gitea-cli`)
+
+Official Gitea CLI for issues, pull requests, and releases
+
+| Property     | Value                 |
+| ------------ | --------------------- |
+| **Category** | dev                   |
+| **Tags**     | `cli`, `git`, `gitea` |
+
 ### GitHub Copilot CLI (`copilot-cli`)
 
 GitHub Copilot CLI for terminal-first AI coding assistance

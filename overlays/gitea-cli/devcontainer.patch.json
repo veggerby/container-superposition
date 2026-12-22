@@ -1,0 +1,6 @@
+{
+    "$schema": "https://raw.githubusercontent.com/devcontainers/spec/main/schemas/devContainer.base.schema.json",
+    "postCreateCommand": {
+        "setup-gitea-cli": "bash .devcontainer/scripts/setup-gitea-cli.sh"
+    }
+}

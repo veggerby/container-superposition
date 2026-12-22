@@ -11,7 +11,7 @@ echo "📦 Installing cloudflared..."
 
 # Pin to a specific version for reproducibility and security
 # Check https://github.com/cloudflare/cloudflared/releases for newer versions
-CF_VERSION="${CLOUDFLARED_VERSION:-2025.2.1}"
+CF_VERSION="${CLOUDFLARED_VERSION:-2026.12.2}"
 
 # Source shared setup utilities
 # shellcheck source=setup-utils.sh

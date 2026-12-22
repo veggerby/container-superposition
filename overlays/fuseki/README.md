@@ -12,7 +12,7 @@ Apache Jena Fuseki provides a local SPARQL 1.1 server and TDB-backed triplestore
 
 | Parameter                  | Default  | Description                                                                 |
 | -------------------------- | -------- | --------------------------------------------------------------------------- |
-| `FUSEKI_VERSION`           | `5.4.0`  | Fuseki image tag                                                            |
+| `FUSEKI_VERSION`           | `5.1.0`  | Fuseki image tag                                                            |
 | `FUSEKI_PORT`              | `3030`   | Host port mapped to Fuseki                                                  |
 | `FUSEKI_ADMIN_PASSWORD`    | `admin`  | Admin password used by the management API and seed loader                   |
 | `FUSEKI_DATASET`           | `ds`     | Default dataset created on first start                                      |
@@ -21,6 +21,8 @@ Apache Jena Fuseki provides a local SPARQL 1.1 server and TDB-backed triplestore
 | `FUSEKI_SEED_MODE`         | `append` | `append` keeps existing triples; `replace` clears the target graph first    |
 | `FUSEKI_SEED_GRAPH`        | ``       | Optional named graph URI; when unset the default graph is used              |
 | `FUSEKI_SEED_CONTENT_TYPE` | `auto`   | Auto-detect from file extension or force one RDF media type                 |
+
+The default is the newest numbered tag published for [`stain/jena-fuseki`](https://hub.docker.com/r/stain/jena-fuseki/tags), not the latest Apache Jena release. The image is published for Linux amd64 only. If your project explicitly sets `FUSEKI_VERSION: '5.4.0'`, remove that override or change it to `'5.1.0'`, then run `cs regen`. Check any local `.devcontainer/.env` override too.
 
 ## Connection
 
