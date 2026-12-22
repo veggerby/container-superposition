@@ -1,0 +1,13 @@
+id: gitea-cli
+name: Gitea CLI (tea)
+description: Official Gitea CLI for issues, pull requests, and releases
+category: dev
+supports: []
+requires: []
+suggests: []
+conflicts: []
+tags:
+    - cli
+    - git
+    - gitea
+ports: []

@@ -50,6 +50,7 @@ export type DevTool =
     | 'codex'
     | 'playwright'
     | 'git-helpers'
+    | 'gitea-cli'
     | 'grpc-tools'
     | 'hermit'
     | 'keycloak'

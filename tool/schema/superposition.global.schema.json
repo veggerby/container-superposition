@@ -96,6 +96,7 @@
                             "gcloud",
                             "gemini-cli",
                             "git-helpers",
+                            "gitea-cli",
                             "go",
                             "grafana",
                             "grpc-tools",

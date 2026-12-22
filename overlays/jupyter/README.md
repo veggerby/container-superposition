@@ -57,16 +57,7 @@ By default, notebooks can be created in the Jupyter container. To use notebooks 
 
 ### Authentication
 
-By default, authentication is disabled for local development:
-
-- No token required
-- No password required
-
-For production or shared environments, set `JUPYTER_TOKEN`:
-
-```bash
-JUPYTER_TOKEN=your-secure-token
-```
+The generated service disables token and password authentication. Setting `JUPYTER_TOKEN` alone does not secure it because the startup command explicitly disables tokens. Keep the notebook port off untrusted networks and do not use this configuration in a shared or production environment.
 
 ### Port Configuration
 
@@ -157,19 +148,7 @@ JupyterLab is enabled by default and provides:
 
 ## Available Images
 
-Jupyter provides different base images:
-
-- `jupyter/minimal-notebook` - Minimal Jupyter with Python (default)
-- `jupyter/scipy-notebook` - Scientific Python stack
-- `jupyter/datascience-notebook` - Julia, Python, R
-- `jupyter/tensorflow-notebook` - TensorFlow and Keras
-- `jupyter/pyspark-notebook` - PySpark
-
-Change via `JUPYTER_VERSION`:
-
-```bash
-JUPYTER_VERSION=scipy-notebook
-```
+The overlay uses `quay.io/jupyter/minimal-notebook:python-3.12` from [Jupyter Docker Stacks](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html). The Docker Hub repository does not publish this tag. `JUPYTER_VERSION` selects a tag of `minimal-notebook`, not another notebook image. To use a different image, override `services.jupyter.image` in `.devcontainer/custom/docker-compose.patch.yml`.
 
 ## Troubleshooting
 

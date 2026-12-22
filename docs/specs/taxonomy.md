@@ -54,6 +54,7 @@ INFRA            — Project infrastructure (tests, CI, tooling)
 | [005-cuda-overlay](005-cuda-overlay/spec.md)             | CUDA (NVIDIA GPU) Overlay             | Final  |
 | [006-rocm-overlay](006-rocm-overlay/spec.md)             | ROCm (AMD GPU) Overlay                | Final  |
 | [012-ollama-cli-overlay](012-ollama-cli-overlay/spec.md) | Split Ollama Service and CLI Overlays | Final  |
+| [067-gitea-cli-overlay](067-gitea-cli-overlay/spec.md)   | Gitea CLI Overlay                     | Final  |
 
 ### OVERLAY-ENRICH
 

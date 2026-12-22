@@ -7,7 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Gitea CLI overlay** - select `gitea-cli` to install the pinned `tea` CLI on Linux amd64 or arm64 without running a Gitea server or mounting host credentials.
+
+### Changed
+
+- **Cloudflared overlay** - update the default Linux binary to the supported `2026.12.2` release; `CLOUDFLARED_VERSION` still overrides it.
+
 ### Fixed
+
+- **Jupyter image source** - use the upstream Quay registry for the default `python-3.12` notebook image. `cs adopt` still recognizes the legacy Docker Hub image.
+- **Fuseki image tag** - default to the published `stain/jena-fuseki:5.1.0` instead of the unavailable `5.4.0`.
 
 - **`/project-config` argument forwarding** — shell arguments now survive prompt-template expansion without wrapper-repair interruptions
 

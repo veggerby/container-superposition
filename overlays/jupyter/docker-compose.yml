@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
     jupyter:
-        image: jupyter/minimal-notebook:${JUPYTER_VERSION:-python-3.12}
+        image: quay.io/jupyter/minimal-notebook:${JUPYTER_VERSION:-python-3.12}
         restart: unless-stopped
         volumes:
             - jupyter-data:/home/jovyan/work

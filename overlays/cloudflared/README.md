@@ -10,6 +10,8 @@ Cloudflare Tunnel for securely exposing local services to the internet — no po
 - **Named tunnels** - Persistent URLs with a Cloudflare account (optional)
 - **HTTPS by default** - All tunnels use TLS automatically
 
+The overlay installs Cloudflared `2026.12.2` by default. Set `CLOUDFLARED_VERSION` in the setup environment to use a different published release. Cloudflare [supports releases within a year of the latest release](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/downloads/).
+
 ## How It Works
 
 `cloudflared` creates an outbound-only connection from your dev container to Cloudflare's edge network. Incoming requests are routed through Cloudflare to your local service — no inbound firewall rules needed.
